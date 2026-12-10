@@ -1,0 +1,101 @@
+qid,query,type,split
+q001,hukum berbohong,bahasa_sehari,dev
+q002,larangan berdusta,kosakata_sama,dev
+q003,minum minuman keras,bahasa_sehari,dev
+q004,larangan meminum khamer,kosakata_sama,dev
+q005,berbakti kepada orang tua,kosakata_sama,dev
+q006,durhaka sama orang tua,bahasa_sehari,dev
+q007,keutamaan sedekah,kosakata_sama,dev
+q008,pahala memberi uang ke orang miskin,bahasa_sehari,dev
+q009,larangan riba,kosakata_sama,dev
+q010,hukum bunga bank dan pinjaman berbunga,bahasa_sehari,dev
+q011,keutamaan shalat berjamaah,kosakata_sama,dev
+q012,sholat bareng-bareng di masjid,bahasa_sehari,dev
+q013,hal yang membatalkan wudlu,kosakata_sama,dev
+q014,batal wudhu karena kentut,bahasa_sehari,dev
+q015,tata cara tayamum,kosakata_sama,dev
+q016,bersuci kalau tidak ada air,bahasa_sehari,dev
+q017,keutamaan puasa Ramadlan,kosakata_sama,dev
+q018,pahala puasa bulan Ramadhan,bahasa_sehari,dev
+q019,zakat fitrah,kosakata_sama,dev
+q020,kewajiban membayar zakat harta,bahasa_sehari,dev
+q021,adab makan dan minum,kosakata_sama,dev
+q022,makan pakai tangan kanan,bahasa_sehari,dev
+q023,menjenguk orang sakit,kosakata_sama,dev
+q024,kunjungan ke orang yang lagi sakit,bahasa_sehari,dev
+q025,hak tetangga,kosakata_sama,dev
+q026,berbuat baik kepada tetangga,bahasa_sehari,dev
+q027,menahan amarah,kosakata_sama,dev
+q028,cara mengendalikan emosi saat marah,bahasa_sehari,dev
+q029,sabar menghadapi musibah,kosakata_sama,dev
+q030,sabar saat ditimpa cobaan,bahasa_sehari,dev
+q031,melunasi hutang,kosakata_sama,dev
+q032,larangan menunda bayar utang,bahasa_sehari,dev
+q033,larangan menggunjing,kosakata_sama,dev
+q034,hukum ghibah dan gosip,bahasa_sehari,dev
+q035,larangan hasad dan dengki,kosakata_sama,dev
+q036,sifat iri hati terhadap orang lain,bahasa_sehari,dev
+q037,larangan sombong,kosakata_sama,dev
+q038,bahaya merasa lebih baik dari orang lain,bahasa_sehari,dev
+q039,keutamaan membaca Al-Qur'an,kosakata_sama,dev
+q040,pahala rajin baca kitab suci,bahasa_sehari,dev
+q041,menepati janji,kosakata_sama,dev
+q042,ciri-ciri orang munafik,kosakata_sama,dev
+q043,hak istri atas suami,kosakata_sama,dev
+q044,kewajiban suami kepada istri,bahasa_sehari,dev
+q045,mahar dalam pernikahan,kosakata_sama,dev
+q046,mas kawin,bahasa_sehari,dev
+q047,adab bersin,kosakata_sama,dev
+q048,doa sebelum tidur,kosakata_sama,dev
+q049,memaafkan kesalahan orang lain,kosakata_sama,dev
+q050,pahala berhaji dan umrah,kosakata_sama,dev
+q051,mandi junub,kosakata_sama,test
+q052,mandi besar setelah berhubungan suami istri,bahasa_sehari,test
+q053,keutamaan lailatul qadar,kosakata_sama,test
+q054,malam yang nilainya lebih baik dari seribu bulan,bahasa_sehari,test
+q055,larangan berzina,kosakata_sama,test
+q056,hukum pacaran dan berduaan dengan lawan jenis,bahasa_sehari,test
+q057,larangan mengadu domba,kosakata_sama,test
+q058,menyebarkan omongan orang supaya mereka bertengkar,bahasa_sehari,test
+q059,larangan bersumpah palsu,kosakata_sama,test
+q060,bersumpah bohong demi dagangan laku,bahasa_sehari,test
+q061,larangan riya,kosakata_sama,test
+q062,pamer ibadah supaya dipuji orang,bahasa_sehari,test
+q063,memandikan jenazah,kosakata_sama,test
+q064,mengurus orang yang baru meninggal,bahasa_sehari,test
+q065,memuliakan tamu,kosakata_sama,test
+q066,cara menyambut tamu yang datang ke rumah,bahasa_sehari,test
+q067,menyayangi anak yatim,kosakata_sama,test
+q068,membantu anak yang ditinggal mati orang tuanya,bahasa_sehari,test
+q069,pembagian harta warisan,kosakata_sama,test
+q070,bagi-bagi harta peninggalan keluarga yang meninggal,bahasa_sehari,test
+q071,keutamaan shalat malam,kosakata_sama,test
+q072,bangun tengah malam untuk beribadah,bahasa_sehari,test
+q073,ziarah kubur,kosakata_sama,test
+q074,berkunjung ke makam keluarga,bahasa_sehari,test
+q075,mengqashar shalat dalam perjalanan,kosakata_sama,test
+q076,bepergian jauh shalat boleh diringkas,bahasa_sehari,test
+q077,keutamaan menuntut ilmu,kosakata_sama,test
+q078,larangan membunuh jiwa tanpa hak,kosakata_sama,test
+q079,keutamaan hari Jumat,kosakata_sama,test
+q080,keutamaan adzan dan iqamah,kosakata_sama,test
+q081,puasa Asyura,kosakata_sama,test
+q082,zakat unta dan kambing,kosakata_sama,test
+q083,wali dalam pernikahan,kosakata_sama,test
+q084,larangan menipu dalam jual beli,kosakata_sama,test
+q085,menyambung tali silaturahmi,kosakata_sama,test
+q086,keutamaan menutup aib sesama muslim,kosakata_sama,test
+q087,keutamaan pemimpin yang adil,kosakata_sama,test
+q088,segala amal tergantung niat,kosakata_sama,test
+q089,kalau lagi haid boleh puasa dan shalat tidak,bahasa_sehari,test
+q090,menggosok gigi sebelum shalat,bahasa_sehari,test
+q091,celana panjang melebihi mata kaki,bahasa_sehari,test
+q092,laki-laki memakai emas dan pakaian sutra,bahasa_sehari,test
+q093,menyembelih hewan saat hari raya haji,bahasa_sehari,test
+q094,syukuran kelahiran bayi,bahasa_sehari,test
+q095,mendamaikan dua orang yang bertengkar,bahasa_sehari,test
+q096,membantu orang yang lagi kesusahan,bahasa_sehari,test
+q097,tidak boleh curiga berlebihan kepada orang lain,bahasa_sehari,test
+q098,pahala orang yang gugur di medan perang,bahasa_sehari,test
+q099,bertobat setelah melakukan dosa besar,bahasa_sehari,test
+q100,memakan harta orang lain dengan cara yang tidak halal,bahasa_sehari,test
