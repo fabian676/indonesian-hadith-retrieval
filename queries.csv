@@ -1,0 +1,101 @@
+qid,query,type,split,query_origin
+q001,hukum berbohong,bahasa_sehari,dev,author_written
+q002,larangan berdusta,kosakata_sama,dev,author_written
+q003,minum minuman keras,bahasa_sehari,dev,author_written
+q004,larangan meminum khamer,kosakata_sama,dev,author_written
+q005,berbakti kepada orang tua,kosakata_sama,dev,author_written
+q006,durhaka sama orang tua,bahasa_sehari,dev,author_written
+q007,keutamaan sedekah,kosakata_sama,dev,author_written
+q008,pahala memberi uang ke orang miskin,bahasa_sehari,dev,author_written
+q009,larangan riba,kosakata_sama,dev,author_written
+q010,hukum bunga bank dan pinjaman berbunga,bahasa_sehari,dev,author_written
+q011,keutamaan shalat berjamaah,kosakata_sama,dev,author_written
+q012,sholat bareng-bareng di masjid,bahasa_sehari,dev,author_written
+q013,hal yang membatalkan wudlu,kosakata_sama,dev,author_written
+q014,batal wudhu karena kentut,bahasa_sehari,dev,author_written
+q015,tata cara tayamum,kosakata_sama,dev,author_written
+q016,bersuci kalau tidak ada air,bahasa_sehari,dev,author_written
+q017,keutamaan puasa Ramadlan,kosakata_sama,dev,author_written
+q018,pahala puasa bulan Ramadhan,bahasa_sehari,dev,author_written
+q019,zakat fitrah,kosakata_sama,dev,author_written
+q020,kewajiban membayar zakat harta,bahasa_sehari,dev,author_written
+q021,adab makan dan minum,kosakata_sama,dev,author_written
+q022,makan pakai tangan kanan,bahasa_sehari,dev,author_written
+q023,menjenguk orang sakit,kosakata_sama,dev,author_written
+q024,kunjungan ke orang yang lagi sakit,bahasa_sehari,dev,author_written
+q025,hak tetangga,kosakata_sama,dev,author_written
+q026,berbuat baik kepada tetangga,bahasa_sehari,dev,author_written
+q027,menahan amarah,kosakata_sama,dev,author_written
+q028,cara mengendalikan emosi saat marah,bahasa_sehari,dev,author_written
+q029,sabar menghadapi musibah,kosakata_sama,dev,author_written
+q030,sabar saat ditimpa cobaan,bahasa_sehari,dev,author_written
+q031,melunasi hutang,kosakata_sama,dev,author_written
+q032,larangan menunda bayar utang,bahasa_sehari,dev,author_written
+q033,larangan menggunjing,kosakata_sama,dev,author_written
+q034,hukum ghibah dan gosip,bahasa_sehari,dev,author_written
+q035,larangan hasad dan dengki,kosakata_sama,dev,author_written
+q036,sifat iri hati terhadap orang lain,bahasa_sehari,dev,author_written
+q037,larangan sombong,kosakata_sama,dev,author_written
+q038,bahaya merasa lebih baik dari orang lain,bahasa_sehari,dev,author_written
+q039,keutamaan membaca Al-Qur'an,kosakata_sama,dev,author_written
+q040,pahala rajin baca kitab suci,bahasa_sehari,dev,author_written
+q041,menepati janji,kosakata_sama,dev,author_written
+q042,ciri-ciri orang munafik,kosakata_sama,dev,author_written
+q043,hak istri atas suami,kosakata_sama,dev,author_written
+q044,kewajiban suami kepada istri,bahasa_sehari,dev,author_written
+q045,mahar dalam pernikahan,kosakata_sama,dev,author_written
+q046,mas kawin,bahasa_sehari,dev,author_written
+q047,adab bersin,kosakata_sama,dev,author_written
+q048,doa sebelum tidur,kosakata_sama,dev,author_written
+q049,memaafkan kesalahan orang lain,kosakata_sama,dev,author_written
+q050,pahala berhaji dan umrah,kosakata_sama,dev,author_written
+q051,mandi junub,kosakata_sama,test,author_written
+q052,mandi besar setelah berhubungan suami istri,bahasa_sehari,test,author_written
+q053,keutamaan lailatul qadar,kosakata_sama,test,author_written
+q054,malam yang nilainya lebih baik dari seribu bulan,bahasa_sehari,test,author_written
+q055,larangan berzina,kosakata_sama,test,author_written
+q056,hukum pacaran dan berduaan dengan lawan jenis,bahasa_sehari,test,author_written
+q057,larangan mengadu domba,kosakata_sama,test,author_written
+q058,menyebarkan omongan orang supaya mereka bertengkar,bahasa_sehari,test,author_written
+q059,larangan bersumpah palsu,kosakata_sama,test,author_written
+q060,bersumpah bohong demi dagangan laku,bahasa_sehari,test,author_written
+q061,larangan riya,kosakata_sama,test,author_written
+q062,pamer ibadah supaya dipuji orang,bahasa_sehari,test,author_written
+q063,memandikan jenazah,kosakata_sama,test,author_written
+q064,mengurus orang yang baru meninggal,bahasa_sehari,test,author_written
+q065,memuliakan tamu,kosakata_sama,test,author_written
+q066,cara menyambut tamu yang datang ke rumah,bahasa_sehari,test,author_written
+q067,menyayangi anak yatim,kosakata_sama,test,author_written
+q068,membantu anak yang ditinggal mati orang tuanya,bahasa_sehari,test,author_written
+q069,pembagian harta warisan,kosakata_sama,test,author_written
+q070,bagi-bagi harta peninggalan keluarga yang meninggal,bahasa_sehari,test,author_written
+q071,keutamaan shalat malam,kosakata_sama,test,author_written
+q072,bangun tengah malam untuk beribadah,bahasa_sehari,test,author_written
+q073,ziarah kubur,kosakata_sama,test,author_written
+q074,berkunjung ke makam keluarga,bahasa_sehari,test,author_written
+q075,mengqashar shalat dalam perjalanan,kosakata_sama,test,author_written
+q076,bepergian jauh shalat boleh diringkas,bahasa_sehari,test,author_written
+q077,keutamaan menuntut ilmu,kosakata_sama,test,author_written
+q078,larangan membunuh jiwa tanpa hak,kosakata_sama,test,author_written
+q079,keutamaan hari Jumat,kosakata_sama,test,author_written
+q080,keutamaan adzan dan iqamah,kosakata_sama,test,author_written
+q081,puasa Asyura,kosakata_sama,test,author_written
+q082,zakat unta dan kambing,kosakata_sama,test,author_written
+q083,wali dalam pernikahan,kosakata_sama,test,author_written
+q084,larangan menipu dalam jual beli,kosakata_sama,test,author_written
+q085,menyambung tali silaturahmi,kosakata_sama,test,author_written
+q086,keutamaan menutup aib sesama muslim,kosakata_sama,test,author_written
+q087,keutamaan pemimpin yang adil,kosakata_sama,test,author_written
+q088,segala amal tergantung niat,kosakata_sama,test,author_written
+q089,kalau lagi haid boleh puasa dan shalat tidak,bahasa_sehari,test,author_written
+q090,menggosok gigi sebelum shalat,bahasa_sehari,test,author_written
+q091,celana panjang melebihi mata kaki,bahasa_sehari,test,author_written
+q092,laki-laki memakai emas dan pakaian sutra,bahasa_sehari,test,author_written
+q093,menyembelih hewan saat hari raya haji,bahasa_sehari,test,author_written
+q094,syukuran kelahiran bayi,bahasa_sehari,test,author_written
+q095,mendamaikan dua orang yang bertengkar,bahasa_sehari,test,author_written
+q096,membantu orang yang lagi kesusahan,bahasa_sehari,test,author_written
+q097,tidak boleh curiga berlebihan kepada orang lain,bahasa_sehari,test,author_written
+q098,pahala orang yang gugur di medan perang,bahasa_sehari,test,author_written
+q099,bertobat setelah melakukan dosa besar,bahasa_sehari,test,author_written
+q100,memakan harta orang lain dengan cara yang tidak halal,bahasa_sehari,test,author_written
